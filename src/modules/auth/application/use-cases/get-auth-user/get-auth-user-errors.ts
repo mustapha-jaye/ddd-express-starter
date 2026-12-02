@@ -1,6 +1,6 @@
 import { Result } from "../../../../../shared/core/result"
 import { UseCaseError } from "../../../../../shared/core/use-case-error"
-import { logger } from "../../../../../shared/util/logger"
+import { logger } from "../../../../../shared/utils/logger"
 
 export namespace GetAuthUserErrors {
     export class UserNotFound extends Result<UseCaseError> {
